@@ -1,0 +1,21 @@
+# CI Matrix Coverage Auditor
+
+> Compare required build and test matrix combinations against recorded outcomes to identify missing, failed, incomplete and duplicate executions.
+
+Created and owned by Shoukhin. MIT. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, synthetic example and limits.
+- [Metadata](project-metadata.json): Structured discovery.
+- [License](LICENSE): MIT terms.
+
+## Source and tests
+- [Implementation](tool.py)
+- [Unit tests](test_tool.py)
+
+## Automation
+- Input: Explicit required matrix entries and observed runs for a single reviewed revision; each entry is a string-valued axis mapping.
+- Output: Per-combination coverage status, missing and unexpected combinations, duplicate observations and overall gate result.
+- Example: python tool.py input.json
+- Test: python -m unittest -v
+- Limits: Offline strict coverage audit, not a CI provider API integration. Does not infer matrix exclusions, retries, revision identity or actual test correctness. Duplicate observations require explicit reconciliation before a pass.

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "ci-matrix-coverage-auditor",
+  "title": "CI Matrix Coverage Auditor",
+  "summary": "Compare required build and test matrix combinations against recorded outcomes to identify missing, failed, incomplete and duplicate executions.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Explicit required matrix entries and observed runs for a single reviewed revision; each entry is a string-valued axis mapping.",
+    "outputs": "Per-combination coverage status, missing and unexpected combinations, duplicate observations and overall gate result.",
+    "documentation": "README.md",
+    "limitations": "Offline strict coverage audit, not a CI provider API integration. Does not infer matrix exclusions, retries, revision identity or actual test correctness. Duplicate observations require explicit reconciliation before a pass."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "ci",
+    "continuous-integration",
+    "test-coverage",
+    "release-engineering",
+    "quality-gates",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Ci",
+    "#ContinuousIntegration",
+    "#TestCoverage",
+    "#ReleaseEngineering",
+    "#QualityGates",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Compare required build and test matrix combinations against recorded outcomes to identify missing, failed, incomplete and duplicate executions. Inputs: Explicit required matrix entries and observed runs for a single reviewed revision; each entry is a string-valued axis mapping. Outputs: Per-combination coverage status, missing and unexpected combinations, duplicate observations and overall gate result. Limits: Offline strict coverage audit, not a CI provider API integration. Does not infer matrix exclusions, retries, revision identity or actual test correctness. Duplicate observations require explicit reconciliation before a pass.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}
